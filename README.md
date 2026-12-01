@@ -1,1 +1,1 @@
-# mega.ai
+# omega.ai
